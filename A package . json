@@ -1,0 +1,11 @@
+Add ESLint scripts to package.json
+
+Inside package.json,add:
+
+Json 
+
+"scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write ."
+}   
