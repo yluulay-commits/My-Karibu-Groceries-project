@@ -1,0 +1,9 @@
+Json 
+
+{
+    "semi": true,
+    "singleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "es5",
+    "prinWidth" 80
+}  
